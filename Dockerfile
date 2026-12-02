@@ -1,4 +1,4 @@
-FROM registry.k8s.io/kubectl:v1.37.2 AS kubectl
+FROM registry.k8s.io/kubectl:v1.37.3 AS kubectl
 
 FROM debian:trixie-slim
 
